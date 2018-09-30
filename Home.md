@@ -32,6 +32,6 @@ _I got the error message while processing, what should I do?_
 
 Read the error message, fix your files and try to reupload them.
 
-_Why did not my mono **TARGET** become as wide as the REFERENCE?_
+_Why did not my mono **TARGET** become as wide as the **REFERENCE**?_
 
 Your **TARGET** track should have some stereo information to process it. If it is pure mono, it is nothing to process.

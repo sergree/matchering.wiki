@@ -1,4 +1,4 @@
-**_May not be actual._**
+**_This is FAQ from original Matchering page. May not be actual._**
 
 _What is Matchering?_
 

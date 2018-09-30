@@ -30,7 +30,7 @@ It is up to you, but we may recommend something: The **REFERENCE** track should 
 
 _I got the error message while processing, what should I do?_
 
-Read the error message, fix your files and try to reupload them.
+Read the error message and fix your files.
 
 _Why did not my mono **TARGET** become as wide as the **REFERENCE**?_
 

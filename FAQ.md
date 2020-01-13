@@ -1,0 +1,35 @@
+> _What is Matchering?_
+
+This is an open source automated audio matching and mastering algorithm.
+
+> _Why does my track need it?_
+
+Your **TARGET** track will have the same power, "frequency color" and stereo width as any **REFERENCE** track after this processing. Also your track will be mastered with the **REFERENCE** track's mastering settings.
+
+> _Does it use a neural network?_
+
+No, and we consider it an advantage in this case. This shows what pure digital signal processing can do without any black boxes.
+
+> _Are there any usage restrictions?_
+
+No, you can use your Matchered tracks wherever you want.
+
+> _How should I prepare my audio before Matchering?_
+
+First of all: your **TARGET** audio should not be clipped. You should leave some headroom about -3 or -6 dB. It is recommended that you load the **TARGET** audio file with the highest possible quality, for e.g. WAV 44100 Hz with 24 or 16 bits. We also recommend that you do not use data processing on the main bus (for e.g. limiters, maximizers, equalizers, etc.).
+
+> _How can I change Matchering settings?_
+
+You can change it by loading another **REFERENCE** track.
+
+> _How do I choose the right **REFERENCE**?_
+
+It's up to you, but we can recommend something: The **REFERENCE** track should have the same genre and style as the **TARGET** track.Also, for a perfect experience, the root key of the **REFERENCE** track must be the same as the root key of the **TARGET** track. Check the structures of the **TARGET** and the **REFERENCE** tracks, for perfect results they should contain similar layers. Check the structure of the **TARGET** and the **REFERENCE** tracks, for perfect results, they should contain the similar layers.
+
+> _I received an error message during processing, what should I do?_
+
+Read the error message and fix your files.
+
+> _Why didn't my mono **TARGET** track get as wide as the **REFERENCE** track?_
+
+Your **TARGET** track should have some stereo information to process it. If it's pure mono, there's nothing to process.

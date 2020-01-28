@@ -24,11 +24,15 @@ You can change it by loading another **REFERENCE** track.
 
 > _How do I choose the right **REFERENCE**?_
 
-It's up to you, but we can recommend something: The **REFERENCE** track should have the same genre and style as the **TARGET** track. Also, for a perfect experience, the root key of the **REFERENCE** track must be the same as the root key of the **TARGET** track. Check the structures of the **TARGET** and the **REFERENCE** tracks, for perfect results they should contain similar layers. Check the structure of the **TARGET** and the **REFERENCE** tracks, for perfect results, they should contain the similar layers.
+It's up to you, but we can recommend something: The **REFERENCE** track should have the same genre and style as the **TARGET** track. Also, for a perfect experience, the root key of the **REFERENCE** track must be the same as the root key of the **TARGET** track. Check the structures of the **TARGET** and the **REFERENCE** tracks, for perfect results they should contain similar layers.
 
 > _I received an error message during processing, what should I do?_
 
 Read the error message and fix your files.
+
+> _Something is not displayed on the web page or is not working correctly, what should I do?_
+
+Update your browser. Use the latest version of Chrome or Firefox.
 
 > _Why didn't my mono **TARGET** track get as wide as the **REFERENCE** track?_
 

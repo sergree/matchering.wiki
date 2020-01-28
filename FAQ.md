@@ -6,14 +6,6 @@ This is an open source automated audio matching and mastering algorithm.
 
 Your **TARGET** track will have the same power, "frequency color" and stereo width as any **REFERENCE** track after this processing. Also your track will be mastered with the **REFERENCE** track's mastering settings.
 
-> _Does it use a neural network?_
-
-No, and we consider it an advantage in this case. This shows what pure digital signal processing can do without any black boxes.
-
-> _Are there any usage restrictions?_
-
-No, you can use your Matchered tracks wherever you want.
-
 > _How should I prepare my audio before Matchering?_
 
 First of all: your **TARGET** audio should not be clipped. You should leave some headroom about -3 or -6 dB. It is recommended that you load the **TARGET** audio file with the highest possible quality, for e.g. WAV 44100 Hz with 24 or 16 bits. We also recommend that you do not use data processing on the main bus (for e.g. limiters, maximizers, equalizers, etc.).
@@ -37,3 +29,11 @@ Update your browser. Use the latest version of Chrome or Firefox.
 > _Why didn't my mono **TARGET** track get as wide as the **REFERENCE** track?_
 
 Your **TARGET** track should have some stereo information to process it. If it's pure mono, there's nothing to process.
+
+> _Are there any usage restrictions?_
+
+No, you can use your Matchered tracks wherever you want.
+
+> _Does it use a neural network?_
+
+No, and we consider it an advantage in this case. This shows what pure digital signal processing can do without any black boxes.

@@ -6,6 +6,10 @@ This is an open source automated audio matching and mastering algorithm.
 
 Your **TARGET** track will have the same power, *frequency color* and stereo width as any **REFERENCE** track after this processing. Also your track will be mastered with the **REFERENCE** track's mastering settings.
 
+> _What music styles does your algorithm work best with?_
+
+Our algorithm works well with almost all music genres and styles (especially EDM), with the exception of experimental music with a very specific **[musical form](https://en.wikipedia.org/wiki/Musical_form)**.
+
 > _How should I prepare my audio before Matchering?_
 
 First of all: your **TARGET** audio should not be clipped. You should leave some headroom about -3 or -6 dB. It is recommended that you load the **TARGET** audio file with the highest possible quality, for e.g. WAV 44100 Hz with 24 or 16 bits. We also recommend that you do not use data processing on the main bus (for e.g. limiters, maximizers, equalizers, etc.).

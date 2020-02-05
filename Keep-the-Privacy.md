@@ -28,4 +28,4 @@ So to make sure that your public web service will not be hacked or subjected to 
 - *(Optional) Implement user authorization and a personal area with file storage*
 - Something else we couldn't remember
 
-[A good guide to this topic](https://testdriven.io/blog/dockerizing-django-with-postgres-gunicorn-and-nginx/).
+[A good guide that solves some of these cases](https://testdriven.io/blog/dockerizing-django-with-postgres-gunicorn-and-nginx/).

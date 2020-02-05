@@ -20,7 +20,7 @@ See above. The reasons are the same.
 
 ***
 
-So to make sure that you will not be hacked or subjected to a DDoS attack, you need to do this at a minimum:
+So to make sure that your public web service will not be hacked or subjected to a DDoS attack, you need to do this at a minimum:
 - Fix all cases from the above list
 - Rewrite the file delivery module to get rid of direct file paths
 - Use nginx with [X-Accel-Redirect](https://www.nginx.com/resources/wiki/start/topics/examples/x-accel/) or Apache with [X-Sendfile](https://tn123.org/mod_xsendfile/) to distribute media files

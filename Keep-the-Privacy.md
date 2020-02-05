@@ -14,7 +14,7 @@ This is done to reduce resource consumption on the end user's computer, so as no
 
 This is also done for the convenience of the end user, so as not to mess with Docker Compose.
 
-> _All Django middleware is removed, [Django deployment checklist](https://docs.djangoproject.com/en/3.0/howto/deployment/checklist/) failed._
+> _[Django deployment checklist](https://docs.djangoproject.com/en/3.0/howto/deployment/checklist/) failed. All Django MIDDLEWARE and unused INSTALLED_APPS are removed from the settings.py._
 
 See above. The reasons are the same.
 

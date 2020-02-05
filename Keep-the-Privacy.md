@@ -21,3 +21,11 @@ See above. The reasons are the same.
 ***
 
 So to make sure that you will not be hacked or subjected to a DDoS attack, you need to do this at a minimum:
+- Fix all cases from the above list
+- Rewrite the file delivery module to get rid of direct file paths
+- Use nginx with [X-Accel-Redirect](https://www.nginx.com/resources/wiki/start/topics/examples/x-accel/) or Apache with [X-Sendfile](https://tn123.org/mod_xsendfile/) to distribute media files
+- Forget about third-party CDNs (for example, [Free and Pro CloudFlare plans](https://www.cloudflare.com/plans/#compare-features) only accepts 100 MB of client maximum upload size) and think about how to protect yourself from DDoS attacks
+- Implement user authorization and a personal area with file storage
+- Something else we couldn't remember
+
+[A good guide to this topic](https://testdriven.io/blog/dockerizing-django-with-postgres-gunicorn-and-nginx/).

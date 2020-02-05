@@ -2,7 +2,7 @@ This page tells about our **[Matchering WEB](https://github.com/sergree/matcheri
 
 Being designed and optimized for home and in-house use, it is not suitable for public use in terms of security and scalability. This is a list of reasons (which we were able to find) why you should not host this app on the Internet:
 
-> _Django, SQLite, Redis and Matchering 2.0 worker in one container._
+> _Django, SQLite, Redis and Matchering 2.0 worker are all in the same container._
 
 Yes, this is a Docker anti-pattern, but it is made for the convenience of the app's end user, not the developers.
 

@@ -10,6 +10,12 @@ Your **TARGET** track will have the same power, *frequency color* and stereo wid
 
 Our algorithm works well with almost all music genres and styles (especially EDM), with the exception of experimental music with a very specific **[musical form](https://en.wikipedia.org/wiki/Musical_form)**.
 
+> _Do you have any video showing how to use it?_
+
+Sure, here you go:
+
+[![Usage Video](http://img.youtube.com/vi/uK93kOWCyMI/0.jpg)](http://www.youtube.com/watch?v=uK93kOWCyMI "How (not) to Use It")
+
 > _How should I prepare my audio before Matchering?_
 
 First of all: your **TARGET** audio should not be clipped. You should leave some headroom about -3 or -6 dB. It is recommended that you load the **TARGET** audio file with the highest possible quality, for e.g. WAV 44100 Hz with 24 or 16 bits. We also recommend that you do not use data processing on the main bus (for e.g. limiters, maximizers, equalizers, etc.).

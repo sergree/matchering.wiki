@@ -18,7 +18,7 @@ Sure, here you go:
 
 > _How should I prepare my audio before Matchering?_
 
-First of all: your **TARGET** audio should not be clipped. You should leave some headroom about -3 or -6 dB. It is recommended that you load the **TARGET** audio file with the highest possible quality, for e.g. WAV 44100 Hz with 24 or 16 bits. We also recommend that you do not use data processing on the main bus (for e.g. limiters, maximizers, equalizers, etc.).
+First of all: your **TARGET** audio should not be clipped. You should leave some headroom about -3 or -6 dB. It is recommended that you load the **TARGET** audio file with the highest possible quality, for e.g. WAV 44100 Hz with 24 or 16 bits. We also recommend that you do not use data processing on the master bus (for e.g. limiters, maximizers, equalizers, etc.).
 
 > _How can I change Matchering settings?_
 

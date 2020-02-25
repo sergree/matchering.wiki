@@ -24,6 +24,12 @@ First of all: your **TARGET** audio should not be clipped. You should leave some
 
 You can change it by loading another **REFERENCE** track.
 
+> _Do you have a video explaining how it works?_
+
+Sure, here you go, but there are a lot of complex stuff:
+
+[![Explanation Video](http://img.youtube.com/vi/pHYQpIBDVzg/0.jpg)](http://www.youtube.com/watch?v=pHYQpIBDVzg "How It Works")
+
 > _How do I choose the right **REFERENCE**?_
 
 It's up to you, but we can recommend something: The **REFERENCE** track should have the same genre and style as the **TARGET** track. Also, for a perfect experience, the root key of the **REFERENCE** track must be the same as the root key of the **TARGET** track. Check the structures of the **TARGET** and the **REFERENCE** tracks, for perfect results they should contain similar layers.

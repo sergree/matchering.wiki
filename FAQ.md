@@ -57,3 +57,7 @@ No, you can use your **Match**ered tracks wherever you want.
 > _Does it use a neural network?_
 
 No, and we consider it an advantage in this case. This shows what pure digital signal processing can do without any black boxes.
+
+> _Do you know where I can find out the perfect BPM and key for my new track?_
+
+Yep, sure. Check out [WhatBPM](https://sergree.github.io/whatbpm). It is a completely free open-source web service from the author of Matchering.

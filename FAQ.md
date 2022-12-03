@@ -16,6 +16,12 @@ Sure, here you go:
 
 [![Usage Video](http://img.youtube.com/vi/uK93kOWCyMI/0.jpg)](http://www.youtube.com/watch?v=uK93kOWCyMI "How (not) to Use It")
 
+> _How can I try it without a local installation?_
+
+Please, watch the video:
+
+[![Without Installation Video](http://i3.ytimg.com/vi/Aw0nH6QqAck/hqdefault.jpg)](https://www.youtube.com/watch?v=Aw0nH6QqAck "Matchering WITHOUT Installation")
+
 > _How should I prepare my audio before Matchering?_
 
 First of all: your **TARGET** audio should not be clipped. You should leave some headroom about -3 or -6 dB. It is recommended that you load the **TARGET** audio file with the highest possible quality, for e.g. WAV 44100 Hz with 24 or 16 bits. We also recommend that you do not use data processing on the master bus (for e.g. limiters, maximizers, equalizers, etc.).

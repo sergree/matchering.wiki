@@ -40,6 +40,10 @@ Sure, here you go, but there are a lot of complex stuff:
 
 It's up to you, but we can recommend something: The **REFERENCE** track should have the same genre and style as the **TARGET** track. Also, for a perfect experience, the root key of the **REFERENCE** track must be the same as the root key of the **TARGET** track. Check the structures of the **TARGET** and the **REFERENCE** tracks, for perfect results they should contain similar layers.
 
+> _Does Matchering have a paper?_
+
+Please read **[this habr article](https://habr.com/ru/post/709120/)**.
+
 > _My results aren't as cool as I thought they would be..._
 
 In order for our algorithm to work properly, your track must be well **[arranged](https://en.wikipedia.org/wiki/Arrangement)** and **[mixed](https://en.wikipedia.org/wiki/Audio_mixing)**.
